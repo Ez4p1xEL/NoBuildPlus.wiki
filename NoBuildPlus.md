@@ -66,7 +66,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | chat | Chat | true | No |
 | leaf-decay | Leaf decaying | true | No |
 | melt | Block Melting | true | Such as ice, packed_ice, snow |
-| fall-damage | Fall Damage | true | Such as ice, packed_ice, snow |
+| fall-damage | Fall Damage | true |  |
 | armorstand | Armor Stand Interacting | false | No |
 | farmbreak | Farm Stepping | false | No |
 | ride | Ride on entity | true | You need to add entity at flags.yml |
