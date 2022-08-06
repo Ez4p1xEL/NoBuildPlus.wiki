@@ -70,6 +70,20 @@ NOTICE: true = allow to use. false = prevent to use.
 | armorstand | Armor Stand Interacting | false | No |
 | farmbreak | Farm Stepping | false | No |
 | ride | Ride on entity | true | You need to add entity at flags.yml |
+| painting | Painting destroying | No |
+| bucket-place | Liquid bucket placing | No |
+| bucket-fill | Bucket filling liquid | No |
+| boat | Boat Damaging/Riding/Placing | No |
+| button | Button Interacting | You can do this at "use" |
+| door-interact | Door Interacting | You can do this at "use" |
+| lever | Lever Interacting | You can do this at "use" |
+| trapdoor-interact | Trapdoor Interacting | You can do this at "use" |
+| fencegate-interact | Fence gate Interacting | You can do this at "use" |
+| drop-item | Item dropping by player | No |
+| egg-throw | Egg throwing | No |
+| snowball-throw | Snowball throwing | No |
+| water-spread | Water spreading | No |
+| lava-spread | Lava spreading | No |
 
 
 ***
