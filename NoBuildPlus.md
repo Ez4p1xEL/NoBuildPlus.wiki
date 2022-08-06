@@ -61,7 +61,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | frame | Frame Interaction/Placing/Breaking | false | No |
 | bed | Interact with bed | false | No |
 | voidtp | Teleport to the spawn location when fell into the void | false | You need to set the spawn loc. See [Commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki#commands) |
-| villager | Interact with villager | false | The flag will not prevent trading with villager |
+| villager | Interact with villager | false | No |
 | command | Command executing | true | No |
 | chat | Chat | true | No |
 | leaf-decay | Leaf decaying | true | No |
