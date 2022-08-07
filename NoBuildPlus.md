@@ -84,7 +84,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | snowball-throw | Snowball throwing | true | No |
 | water-spread | Water spreading | true | No |
 | lava-spread | Lava spreading | true | No |
-| fly | Player flying | true | No |
+| fly | Player flying | false | No |
 | teleport | Player teleporting | true | Player can't teleport in / teleported to that world if it is false |
 
 
