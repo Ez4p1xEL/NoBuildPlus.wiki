@@ -86,6 +86,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | lava-spread | Lava spreading | true | No |
 | fly | Player flying | false | No |
 | teleport | Player teleporting | true | Player can't teleport in / teleported to that world if it is false |
+| mob-spawn | Mob Spawning | IDK | No |
 
 
 ***
