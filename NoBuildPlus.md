@@ -26,6 +26,7 @@ aliase: nbp
 /NoBuildPlus tp Teleport to the spawn of current world.  
 /NoBuildPlus reload Reload the configuration.   
 
+The Tab Completer is supported from v1.2.8
 
 ***
 
@@ -51,7 +52,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | build | Block placing | false | No |
 | use | Block using | true | Such as workbench, furnace, enchanted table |
 | container | To use the containers (chest) | false | No |
-| move | Moving | true | No |
+| move | Moving | true | Removed at v1.2.8 |
 | mob-damage | Take damage to the mob | true | No |
 | mob-explode | Explosion by the mob | false | No |
 | pvp | Take damage with other players | false | No |
@@ -87,6 +88,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | fly | Player flying | false | No |
 | teleport | Player teleporting | true | Player can't teleport in / teleported to that world if it is false |
 | mob-spawn | Mob Spawning | true | No |
+| minecart | Minecart Placing | true | No |
 
 
 ***
