@@ -47,7 +47,7 @@ nobuildplus.bypass Bypass the flags settings (You can change it for your world)
 
 NOTICE: true = allow to use. false = prevent to use.
 
-| Flag | Introduction | Default | Note |
+| Flag | Description | Default | Note |
 | :-----: | :----: | :----: | :----: |
 | break | Block Destroying | false | No |
 | build | Block Placing | false | No |
