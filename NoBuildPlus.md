@@ -21,6 +21,7 @@ aliase: nbp
 /NoBuildPlus add <world> Add world to the list.  
 /NoBuildPlus remove <world> Remove world from the list.  
 /NoBuildPlus clear Clear the list.  
+/NoBuildPlus flag <world> <flag> <state> Set the state for the flag of the world.
 /NoBuildPlus flag list View flags list.  
 /NoBuildPlus setspawn Set spawn location of current world. (for flag: voidtp)  
 /NoBuildPlus tp Teleport to the spawn of current world.  
@@ -48,48 +49,48 @@ NOTICE: true = allow to use. false = prevent to use.
 
 | Flag | Introduction | Default | Note |
 | :-----: | :----: | :----: | :----: |
-| break | Block destroying | false | No |
-| build | Block placing | false | No |
-| use | Block using | true | Such as workbench, furnace, enchanted table |
-| container | To use the containers (chest) | false | No |
+| break | Block Destroying | false | No |
+| build | Block Placing | false | No |
+| use | Block Using | true | Such as workbench, furnace, enchanted table |
+| container | Using the Containers (chest) | false | No |
 | move | Moving | true | Removed at v1.2.8 |
-| mob-damage | Take damage to the mob | true | No |
-| mob-explode | Explosion by the mob | false | No |
-| pvp | Take damage with other players | false | No |
-| shoot | Player shooting arrow | true | It only work at player |
+| mob-damage | Take Damage to the Mob | true | No |
+| mob-explode | Explosion by the Mob | false | No |
+| pvp | Taking Damage with Other Players | false | No |
+| shoot | Player Shooting Arrow | true | It only work at player |
 | tnt | TNT explosion | false | Still take damage |
-| tnt-damage | TNT explosion damage | false | Still explode |
+| tnt-damage | TNT Explosion Damage | false | Still explode |
 | frame | Frame Interaction/Placing/Breaking | false | No |
-| bed | Interact with bed | false | No |
-| voidtp | Teleport to the spawn location when fell into the void | false | You need to set the spawn loc. See [Commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki#commands) |
-| villager | Interact with villager | false | No |
-| command | Command executing | true | No |
-| chat | Chat | true | No |
-| leaf-decay | Leaf decaying | true | No |
+| bed | Interaction with Bed | false | No |
+| voidtp | Teleporting to the Spawn Location when Felling into the Void | false | You need to set the spawn loc. See [Commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki#commands) |
+| villager | Interact with Villager | false | No |
+| command | Command Executing | true | No |
+| chat | Chatting | true | No |
+| leaf-decay | Leaf Decaying | true | No |
 | melt | Block Melting | true | Such as ice, packed_ice, snow |
 | fall-damage | Fall Damage | true |  |
-| armorstand | Armor Stand Interacting | false | No |
+| armorstand | Armor Stand Interaction | false | No |
 | farmbreak | Farm Stepping | false | No |
 | ride | Ride on entity | true | You need to add entity at flags.yml |
-| painting | Painting destroying | true | No |
-| bucket-place | Liquid bucket placing | false | No |
-| bucket-fill | Bucket filling liquid | false | No |
+| painting | Painting Destroying | true | No |
+| bucket-place | Liquid Bucket Placing | false | No |
+| bucket-fill | Bucket Filling Liquid | false | No |
 | boat | Boat Damaging/Riding/Placing | false | No |
 | button | Button Interacting | true | You can do this at "use" |
 | door-interact | Door Interacting | true | You can do this at "use" |
 | lever | Lever Interacting | true | You can do this at "use" |
 | trapdoor-interact | Trapdoor Interacting | true | You can do this at "use" |
-| fencegate-interact | Fence gate Interacting | true | You can do this at "use" |
-| drop-item | Item dropping by player | true | No |
+| fencegate-interact | Fence Gate Interacting | true | You can do this at "use" |
+| drop-item | Item Dropping by Player | true | No |
 | egg-throw | Egg throwing | true | No |
 | snowball-throw | Snowball throwing | true | No |
-| water-spread | Water spreading | true | No |
-| lava-spread | Lava spreading | true | No |
-| fly | Player flying | false | No |
-| teleport | Player teleporting | true | Player can't teleport in / teleported to that world if it is false |
+| water-spread | Water Spreading | true | No |
+| lava-spread | Lava Spreading | true | No |
+| fly | Player Flying | false | No |
+| teleport | Player Teleporting | true | Player can't teleport in / teleported to that world if it is false |
 | mob-spawn | Mob Spawning | true | No |
 | minecart | Minecart Placing | true | No |
-
+| item-pickup | Item Picking Up by Player | true |
 
 ***
 
