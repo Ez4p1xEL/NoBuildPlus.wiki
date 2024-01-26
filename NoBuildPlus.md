@@ -90,7 +90,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | teleport | Player Teleporting | true | Player can't teleport in / teleported to that world if it is false |
 | mob-spawn | Mob Spawning | true | No |
 | minecart | Minecart Placing | true | No |
-| item-pickup | Item Picking Up by Player | true |
+| item-pickup | Item Picking Up by Player | true | No |
 
 ***
 
