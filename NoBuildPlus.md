@@ -21,7 +21,7 @@ aliase: nbp
 /NoBuildPlus add <world> Add world to the list.  
 /NoBuildPlus remove <world> Remove world from the list.  
 /NoBuildPlus clear Clear the list.  
-/NoBuildPlus flag <world> <flag> <state> Set the state for the flag of the world.
+/NoBuildPlus flag <world> <flag> <state> Set the state for the flag of the world.  
 /NoBuildPlus flag list View flags list.  
 /NoBuildPlus setspawn Set spawn location of current world. (for flag: voidtp)  
 /NoBuildPlus tp Teleport to the spawn of current world.  
