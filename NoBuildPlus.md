@@ -91,6 +91,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | mob-spawn | Mob Spawning | true | No |
 | minecart | Minecart Placing | true | No |
 | item-pickup | Item Picking Up by Player | true | No |
+| potion | Potion Throwing and Drinking by Player | true | No |
 
 ***
 
