@@ -94,6 +94,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | potion | Potion Throwing and Drinking by Player | true | No |
 | bonemeal | Bone Meal Using on Blocks | true | No |
 | elytra | Gliding from Using Elytra | false | No |
+| nether | Nether Portal Creation | true | No |
 
 ***
 
