@@ -93,6 +93,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | item-pickup | Item Picking Up by Player | true | No |
 | potion | Potion Throwing and Drinking by Player | true | No |
 | bonemeal | Bone Meal Using on Blocks | true | No |
+| Elytra | Gliding from Using Elytra | false | No |
 
 ***
 
