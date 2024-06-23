@@ -62,7 +62,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | tnt-damage | TNT Explosion Damage | false | Still explode |
 | frame | Frame Interaction/Placing/Breaking | false | No |
 | bed | Interaction with Bed | false | No |
-| voidtp | Teleporting to the Spawn Location when Felling into the Void | false | You need to set the spawn loc. See [Commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki#commands) |
+| voidtp | Teleporting to the Spawn Location when Falling into the Void | false | You need to set the spawn loc. See [Commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki#commands) |
 | villager | Interact with Villager | false | No |
 | command | Command Executing | true | No |
 | chat | Chatting | true | No |
