@@ -1,1 +1,1 @@
-test
+You can find update logs on (SpigotMC)[https://www.spigotmc.org/resources/nobuildplus.101815/updates]
