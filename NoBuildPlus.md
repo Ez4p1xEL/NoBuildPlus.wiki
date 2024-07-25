@@ -95,6 +95,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | bonemeal | Bone Meal Using on Blocks | true | No |
 | elytra | Gliding from Using Elytra | false | No |
 | nether | Nether Portal Creation | true | No |
+| coral-decay | Coral Decaying | true | No |
 
 ***
 
