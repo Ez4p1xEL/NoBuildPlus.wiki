@@ -96,6 +96,8 @@ NOTICE: true = allow to use. false = prevent to use.
 | elytra | Gliding from Using Elytra | false | No |
 | nether | Nether Portal Creation | true | No |
 | coral-decay | Coral Decaying | true | No |
+| fire-spawn | Fire Spawning | false | No |
+| sign-edit | Sign Text Editing | false | No |
 
 ***
 
