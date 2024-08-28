@@ -98,6 +98,8 @@ NOTICE: true = allow to use. false = prevent to use.
 | coral-decay | Coral Decaying | true | No |
 | fire-spawn | Fire Spawning | false | No |
 | sign-edit | Sign Text Editing | false | No |
+| dye | Sheep Wool Deing | false | No |
+| piston | Piston Triggering | true | No |
 
 ***
 
