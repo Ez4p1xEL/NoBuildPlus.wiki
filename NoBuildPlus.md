@@ -100,6 +100,9 @@ NOTICE: true = allow to use. false = prevent to use.
 | sign-edit | Sign Text Editing | false | No |
 | dye | Sheep Wool Deing | false | No |
 | piston | Piston Triggering | true | No |
+| ice-form | Ice Formation | true | No |
+| hook | Hooking Others with Fishing Rod | false | No |
+| fish | Fishing | true | No |
 
 ***
 
