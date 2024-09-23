@@ -1,27 +1,27 @@
-## Introduction
+## Introduction  
 This plugin aims to provide a simple way to manage the flags of each world.  
 Therefore, it only provides the protection to the certain worlds, but not the area!  
   
 **Residence** and **Dominion** are supported for NoBuildPlus.  
-Anything happened in the area created by them will not be affected by NBP.
-
-## Steps
+Anything happened in the area created by them will not be affected by NBP.  
+  
+## Steps  
 **Installation**  
 You need to download NoBuildPlus.jar from SpigotMC  
 and move it into the folder 'plugins' where is located in your server folder.  
 After that, start your server!  
   
-**Enable the world at NoBuildPlus**
+**Enable the world at NoBuildPlus**  
 Before setting up the flags, you need to add the world you want to manage at NoBuildPlus.  
 Therefore, the plugin will start protect the world you want.  
-Execute the command: **/nbp add <world>**
-
-**Setting the flags of world**
+Execute the command: **/nbp add <world>**  
+  
+**Setting the flags of world**  
 If you want to adjust whether should NoBuildPlus protect with the flag.  
 There are 3 ways for you to manage.  
-***Reminders: True equals to ALLOW, False equals to PREVENT
+***Reminders: True equals to ALLOW, False equals to PREVENT  
   
-1. In game command 
+1. In game command  
   - Execute the command: **/nbp flag <world> <flag> <true/false>**  
   - Done!  
   - If you need to see the flag list, you may check the description in wiki OR use **/nbp flag list** to see.  
