@@ -19,7 +19,7 @@ Execute the command: **/nbp add <world>**
 ## **Setting the flags of world**  
 If you want to adjust whether should NoBuildPlus protect with the flag.  
 There are 3 ways for you to manage.  
-***Reminders: True equals to ALLOW, False equals to PREVENT  
+***Reminders: True equals to ALLOW, False equals to PREVENT***  
   
 ###1. In game command  
   - Execute the command: **/nbp flag <world> <flag> <true/false>**  
