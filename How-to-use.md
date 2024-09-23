@@ -1,11 +1,11 @@
-## Introduction  
+# Introduction  
 This plugin aims to provide a simple way to manage the flags of each world.  
 Therefore, it only provides the protection to the certain worlds, but not the area!  
   
 **Residence** and **Dominion** are supported for NoBuildPlus.  
 Anything happened in the area created by them will not be affected by NBP.  
   
-## Steps  
+# Steps  
 ### **Installation**  
 You need to download NoBuildPlus.jar from SpigotMC  
 and move it into the folder 'plugins' where is located in your server folder.  
