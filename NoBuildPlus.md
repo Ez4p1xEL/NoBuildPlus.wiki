@@ -106,6 +106,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | crystal | Ender Crystal Interacting | false | No |
 | flower-pot | Flower Pot Interacting | true | No |
 | books-interact | Chiseled Bookshelf Interacting | true | No |
+| hunger | Players Being Hungry | true | No |
 ***
 
 > ### **bStats**
