@@ -107,7 +107,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | flower-pot | Flower Pot Interacting | true | No |
 | books-interact | Chiseled Bookshelf Interacting | true | No |
 | hunger | Players Being Hungry | true | No |
-| berries | Players Harvesting Glow Berries | true | The flag name may be adjusted in the future |
+| berries | Players Harvesting Glow Berries | true | The flag may be adjusted in the future |
 ***
 
 > ### **bStats**
