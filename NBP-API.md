@@ -2,4 +2,5 @@
 
 ### Get the instance of NBPAPI
 ```java
-NBPAPI nbp = NoBuildPlus.getInstance().getAPI();```
+NBPAPI nbp = NoBuildPlus.getInstance().getAPI();
+```
