@@ -1,4 +1,4 @@
-> ## Use of NoBuildPlus API (NBPAPI)  
+## Use of NoBuildPlus API (NBPAPI)  
 
 ### Get the instance of NBPAPI
 ```java
