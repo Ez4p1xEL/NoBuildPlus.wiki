@@ -11,4 +11,6 @@ NBPAPI nbp = NoBuildPlus.getInstance().getAPI();
 public boolean canExecute(String world, Flags flag) {
         return flag.isEnabled(world);
     }
+// Example: If you dont want the players to break.
+// Then the return value should be TRUE.
 ```
