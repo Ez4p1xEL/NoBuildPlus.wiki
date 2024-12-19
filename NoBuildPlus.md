@@ -60,7 +60,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | shoot | Player Shooting Arrow | true | It only work at player |
 | tnt | TNT explosion | false | Still take damage |
 | tnt-damage | TNT Explosion Damage | false | Still explode |
-| frame | Frame Interaction/Placing/Breaking | false | Set include-glow-frame to TRUE if your minecraft server version is higher than 1.17 |
+| frame | Frame Interaction/Placing/Breaking | false | Set include-glow-frame (in flags.yml) to TRUE if your minecraft server version is higher than 1.17 |
 | bed | Interaction with Bed | false | No |
 | voidtp | Teleporting to the Spawn Location when Falling into the Void | false | You need to set the spawn loc. See [Commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki#commands) |
 | villager | Interact with Villager | false | No |
