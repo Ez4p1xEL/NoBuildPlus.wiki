@@ -111,6 +111,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | craft | Players Crafting | true | No |
 | heal | Players healing | true | No |
 | turtle-egg | Players Stepping on Turtle Eggs | false | No |
+| lightning | Lightning | true| you can remove fire from lightning without preventing lightning in flags.yml |
 ***
 
 > ### **bStats**
