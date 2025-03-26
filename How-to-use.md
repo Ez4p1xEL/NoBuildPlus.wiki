@@ -22,7 +22,7 @@ There are 3 ways for you to manage.
 ***Reminders: True equals to ALLOW, False equals to PREVENT***  
   
 ### 1. In game command  
-  - Execute the command: **/nbp flag <world> <flag> <true/false>**  
+  - Execute the command: /nbp flag <world>  <flag>  <true/false>**
   - Done!  
   - If you need to see the flag list, you may check the description in wiki OR use **/nbp flag list** to see.  
   
