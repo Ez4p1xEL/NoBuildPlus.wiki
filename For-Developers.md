@@ -30,6 +30,7 @@ public class ClassName extends Hooks {
         return false;
     }
 }
+```
 
 ### Pull Request!
 Or use it for yourself
