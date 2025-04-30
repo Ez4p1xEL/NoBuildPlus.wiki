@@ -12,21 +12,25 @@ public class ClassName extends Hooks {
 
     @Override
     public boolean cancel(player player) {
+        // Add your code here.
         return false;
     }
 
     @Override
     public boolean cancel(Entity entity) {
+        // Add your code here.
         return false;
     }
 
     @Override
     public boolean cancel(Block block) {
+        // Add your code here.
         return false;
     }
 
     @Override
     public boolean cancel(Location loc) {
+        // Add your code here.
         return false;
     }
 }
