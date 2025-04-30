@@ -3,7 +3,7 @@
 You should get the source code before adding stuff.
 
 ### Add a class
-The name of the class should starts with H + abbreviation of the corresponding plugin name.  
+The name of the class should starts with H + abbreviation (or first three letters) of the corresponding plugin name.  
 E.g. Making a class for Residence, the name of the class should be HRes  
 ```java
 public class ClassName extends Hooks {
