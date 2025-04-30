@@ -1,5 +1,5 @@
 ## Add Other Plugins Compatibilities
-### Fork or download the source code
+### Download the source code
 You should get the source code before adding stuff.
 
 ### Add a class
