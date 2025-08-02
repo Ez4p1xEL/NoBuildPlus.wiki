@@ -73,7 +73,7 @@ Or use it for yourself
 	}
 ```
 
-REPLACE `VERSION` to version in [realeses](https://github.com/Ez4p1xEL/NoBuildPlus/releases)
+REPLACE `VERSION` to version in [releases](https://github.com/Ez4p1xEL/NoBuildPlus/releases)
 
 ## Use of NoBuildPlus API (NBPAPI)  
 
