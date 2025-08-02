@@ -39,6 +39,40 @@ public class ClassName extends Hooks {
 ### Pull Request!
 Or use it for yourself
 
+## Import NoBuildPlus as Dependency in Your Development  
+
+[![](https://jitpack.io/v/Ez4p1xEL/NoBuildPlus.svg)](https://jitpack.io/#Ez4p1xEL/NoBuildPlus)
+### Maven
+```
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+
+        <dependency>
+	    <groupId>com.github.Ez4p1xEL</groupId>
+	    <artifactId>NoBuildPlus</artifactId>
+	    <version>VERSION</version>
+	</dependency>
+```
+
+### Gradle
+```	dependencyResolutionManagement {
+		repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+		repositories {
+			mavenCentral()
+			maven { url 'https://jitpack.io' }
+		}
+	}
+
+	dependencies {
+	        implementation 'com.github.Ez4p1xEL:NoBuildPlus:VERSION'
+	}
+```
+
+REPLACE `VERSION` to version in [realeses](https://github.com/Ez4p1xEL/NoBuildPlus/releases)
 
 ## Use of NoBuildPlus API (NBPAPI)  
 
