@@ -43,7 +43,7 @@ Or use it for yourself
 
 [![](https://jitpack.io/v/Ez4p1xEL/NoBuildPlus.svg)](https://jitpack.io/#Ez4p1xEL/NoBuildPlus)
 ### Maven
-```
+```xml
 	<repositories>
 		<repository>
 		    <id>jitpack.io</id>
@@ -59,7 +59,8 @@ Or use it for yourself
 ```
 
 ### Gradle
-```	dependencyResolutionManagement {
+```groovy
+	dependencyResolutionManagement {
 		repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
 		repositories {
 			mavenCentral()
