@@ -113,6 +113,8 @@ NOTICE: true = allow to use. false = prevent to use.
 | turtle-egg | Players Stepping on Turtle Eggs | false | No |
 | lightning | Lightning | true | you can remove fire from lightning without preventing lightning in flags.yml |
 | tnt-prime | TNT Priming | true | No |
+| pressure-plate | Pressure Plate Interacting | true | No |
+| fire-spread | Fire Spreading and Damaging Blocks | true | No |
 ***
 
 > ### **bStats**
