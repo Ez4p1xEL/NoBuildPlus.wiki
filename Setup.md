@@ -1,20 +1,7 @@
-> ### **NoBuildPlus**
+### Introduction
+This plugin is providing flags for you to manage certain worlds in your Minecraft server.  
 
-The plugin has been released at [SpigotMC](https://www.spigotmc.org/resources/nobuildplus.101815/), [MCBBS](https://www.mcbbs.net/thread-1335807-1-1.html), [GitHub](https://github.com/Ez4p1xEL/NoBuildPlus) and [Gitee](https://gitee.com/Ez4p1xEL/NoBuildPlus). 
-
-Also, this plugin is using [bStats](https://bstats.org/plugin/bukkit/NoBuildPlus/15126) and update checker by spigotmc.
-
-My Discord server: [Join me](https://discord.gg/UJNAGjuyhS)
-
-* **NOTE: MY ENGLISH IS NOT GOOD. PLEASE DO NOT MIND. THANKS!**
-
-
-***
-
-> ### **Commands**
-
-* _**These may not be the latest commands. Please check the plugin at spigotmc!**_
-
+### Commands
 aliase: nbp
 /NoBuildPlus help View help.  
 /NoBuildPlus list View enable worlds list.  
@@ -26,24 +13,13 @@ aliase: nbp
 /NoBuildPlus setspawn Set spawn location of current world. (for flag: voidtp)  
 /NoBuildPlus tp Teleport to the spawn of current world.  
 /NoBuildPlus reload Reload the configuration.   
-
 The Tab Completer is supported from v1.2.8
 
-***
-
-> ### **Permissions**
-
-* _**These may not be the latest permissions. Please check the plugin at spigotmc!**_
-
+### Permissions
 nobuildplus.use To use the commands  
 nobuildplus.bypass Bypass the flags settings (You can change it for your world)  
 
-***
-
-> ### **Flags List**
-
-* _**The following flags may not include the latest flag. You should check the spigotmc for flags list.**_
-* _**The below flags list are only to tell you what they do.**_
+### Flags
 
 NOTICE: true = allow to use. false = prevent to use.
 
@@ -115,8 +91,7 @@ NOTICE: true = allow to use. false = prevent to use.
 | tnt-prime | TNT Priming | true | No |
 | pressure-plate | Pressure Plate Interacting | true | No |
 | fire-spread | Fire Spreading and Damaging Blocks | true | No |
-***
 
-> ### **bStats**
+### bStats
 
 ![](https://bstats.org/signatures/bukkit/nobuildplus.svg)
