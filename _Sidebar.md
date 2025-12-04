@@ -11,7 +11,7 @@
 **[Setting the flags of world](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#setting-the-flags-of-world)**  
 - [In-game commands](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#1-in-game-command)
 - [In-game menu](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#2-in-game-menu)
-- [In YAML](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#3-in-yaml)
+- [In YAML](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#3-in-yaml)  
 **[Configuring flags](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#adjusting-the-flags)**  
 **[Configuring Global Settings](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#adjusting-the-global-settings)**  
 **[Changing bypass permission](https://github.com/Ez4p1xEL/NoBuildPlus/wiki/How-to-use#changing-the-bypass-permission-for-each-world)**  
